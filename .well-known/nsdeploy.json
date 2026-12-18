@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "grant_desk",
+      "front_man": "grant_desk_assistant",
+      "aliases": [
+        "grant_desk",
+        "grant_desk_assistant"
+      ],
+      "url": "grant_desk"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
