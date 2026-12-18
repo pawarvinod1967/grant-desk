@@ -1,83 +1,11 @@
 {
-  "brand": "GrantDesk India Assistant",
   "networks": [
     {
-      "name": "grant_desk",
-      "front_man": "grant_desk_assistant",
-      "hocon": "./grant_desk.network.json",
-      "description": "Discover India-eligible Web3 and AI grants, calculate USD/INR funding budgets, shortlist programs, and lock verified application packets.",
-      "tags": [
-        "agentified-website"
-      ],
-      "sample_queries": [
-        "Which AI or Web3 grants are open for builders in India right now?",
-        "Add the Solana Foundation India Grant and Agentic Engineering Micro-Grant to my shortlist.",
-        "Lock an application packet for Vinod Pawar for the project Stellar Dual-Oracle Guard.",
-        "What open hackathons are listed on Deadline Desk right now?"
-      ]
+      "name": "grant_desk"
     }
   ],
-  "llm_router": {
-    "base_url": "https://otari.ai/api/v1/api/v1",
-    "mock": false,
-    "byok_router": "https://otari.ai/api/v1/api/v1"
-  },
-  "allowed_peers": [
-    "https://deadline-desk-agent.vercel.app",
-    "https://pricing-beacon-hub.github.io"
-  ],
-  "peer_policy": {
-    "mode": "closed",
-    "deny_origins": [],
-"note": "Calls only Deadline Desk and Pricing Beacon in allowed_peers after visitor consent."
-},
-"agent_mcp": {
-"protocol": "nsdeploy-agent-mcp/v1",
-"network": "grant_desk",
-"front_man": "grant_desk_assistant",
-"available": false,
-"reason": "Static Open Agentic Web bundle hosted on GitHub Pages."
-},
-"theme": {
-"primary": "#0f766e"
-},
-"linking": {
-"protocol": "nsdeploy-link/v1",
-"exports": [
-{
-"network": "grant_desk",
-"front_man": "grant_desk_assistant",
-"aliases": [
-"grant_desk",
-"grant_desk_assistant"
-],
-"url": "grant_desk"
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
 }
-],
-"imports": [],
-"link_updates": {
-"mode": "browser-local"
-}
-},
-"deployment": {
-"mode": "static",
-"self_contained_runtime": true,
-"browser_mock": false,
-"direct_byok": true,
-"direct_mcp_requires_cors": true,
-"public_mcp_facade": false
-},
-"actions": {
-"version": 1,
-"module": "./site-actions.js",
-"bridge": "./bridge/action-bridge.html",
-"agentTools": [
-"get_desk_state",
-"filter_grants",
-"add_to_shortlist",
-"lock_application_packet"
-]
-}
-}
-
-
