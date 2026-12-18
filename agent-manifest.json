@@ -18,9 +18,9 @@
     }
   ],
   "llm_router": {
-    "base_url": "https://otari.ai/api/v1/api/v1",
+    "base_url": "https://otari.ai/api/v1",
     "mock": false,
-    "byok_router": "https://otari.ai/api/v1/api/v1"
+    "byok_router": "https://otari.ai/api/v1"
   },
   "allowed_peers": [
     "https://deadline-desk-agent.vercel.app",
